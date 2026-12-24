@@ -15,7 +15,7 @@
 		the_privacy_policy_link( '', '<span role="separator" aria-hidden="true"></span>' );
 	}
 	?>
-	&copy; <?php echo date( 'Y' ); ?> Alexander Kadyrov
+	&copy; <?php echo date( 'Y' ); ?> Alex Kadyrov
 	<br />
 	<script type="text/javascript">document.write("<a href='//www.liveinternet.ru/click' target=_blank rel=nofollow><img src='//counter.yadro.ru/hit?t26.1;r"+escape(document.referrer)+((typeof(screen)=="undefined")?"":";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+";h"+escape(document.title.substring(0,150))+";"+Math.random()+"' alt='' title='LiveInternet: number of visitors for today is"+" shown' "+"border='0' width='88' height='15'><\/a>")</script>
 
