@@ -1,5 +1,5 @@
 FROM wordpress:latest
-MAINTAINER Alexander Kadyrov <gruz0.mail@gmail.com>
+LABEL org.opencontainers.image.authors="Alex Kadyrov"
 
 COPY bin/activate_debug.sh /usr/local/bin
 RUN apt-get update && \
